@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENZY ROYAL COLLEGE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Header */
+header{
+    background:rgba(75,0,130,0.9);
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:white;
+    color:purple;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.logo-text h2{
+    font-size:24px;
+}
+
+.logo-text p{
+    font-size:12px;
+    color:#ddd;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(75,0,130,0.7),
+    rgba(75,0,130,0.7)),
+    url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1500&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:gold;
+    color:purple;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Sections */
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    color:purple;
+    margin-bottom:30px;
+}
+
+.about, .contact{
+    background:white;
+}
+
+.courses{
+    background:#f0e6ff;
+}
+
+.course-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:purple;
+    margin-bottom:10px;
+}
+
+/* Contact */
+.contact-info{
+    text-align:center;
+    line-height:2;
+    font-size:18px;
+}
+
+/* Footer */
+footer{
+    background:purple;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-circle">ERC</div>
+
+        <div class="logo-text">
+            <h2>ENZY ROYAL COLLEGE</h2>
+            <p>Success Through Hardwork</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>ENZY ROYAL COLLEGE</h1>
+        <p>Excellence in Education and Character Building</p>
+        <a href="#about" class="btn">Learn More</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+
+    <p style="text-align:center; font-size:18px;">
+        ENZY ROYAL COLLEGE is a leading educational institution
+        dedicated to nurturing future leaders through quality
+        education, discipline, innovation, and academic excellence.
+        We believe in our motto:
+        <strong>Success Through Hardwork.</strong>
+    </p>
+</section>
+
+<!-- Courses -->
+<section class="courses" id="courses">
+    <h2>Our Academic Programs</h2>
+
+    <div class="course-box">
+
+        <div class="card">
+            <h3>Science</h3>
+            <p>Physics, Chemistry, Biology and Mathematics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Commercial</h3>
+            <p>Accounting, Commerce, Economics and Business Studies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Arts</h3>
+            <p>Literature, Government, CRS and Languages.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-info">
+        <p><strong>Address:</strong> No 26 Dr Billy Okoye Boulvevard,Along Immigration Road, G.R.A.Awka.</p>
+        <p><strong>Email:</strong> ifuubabeyy@gmail.com</p>
+        <p><strong>Phone:</strong> 08035820896</p>
+
+        <button onclick="showMessage()" class="btn">
+            Send Enquiry
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 ENZY ROYAL COLLEGE | Success Through Hardwork</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("Thank you for contacting ENZY ROYAL COLLEGE. We will get back to you soon!");
+}
+</script>
+
+</body>
+</html>
